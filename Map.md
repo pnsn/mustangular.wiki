@@ -1,7 +1,7 @@
 ## Default View
 The search parameters and currently selected metric are shown on the top of the page. On the right is a button to return the user to the original edit query form. 
 
-
+[For More about Changing the Display Click Here](https://github.com/pnsn/mustangular/wiki/Map-Configuration)
 
 ### Displayed Values
 The map displays each station with a single value. The value is calculated for a single channel for the selected metric over the time range. The selected metric and the display value can be changed on the right. If there is no data for the metric, it will not be selectable. MUSTANGular will choose the first channel that has data, in order of the channel prioritization list. The priority can be configured by selecting channel priority and rearranging the channels. {MORE HERE ABOUT CHANNEL SELECTION}
