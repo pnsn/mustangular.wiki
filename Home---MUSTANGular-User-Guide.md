@@ -9,6 +9,8 @@ The measurements information is from the [IRIS MUSTANG measurements service](htt
 
 ### Map: [More about map](https://github.com/pnsn/mustangular/wiki/Map)
 
+***
+
 ### URL Parameters:
 The form and map view data can be altered with the url. Accepted URL parameters for selecting data are:
 Comma separated lists and wild cards (* and ?) are allowed.
