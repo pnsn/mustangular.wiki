@@ -1,6 +1,6 @@
 * Home
 * Form
 * Map
-  * Controls and Configuration
+  * Sidebar Controls
   * Interacting with the Map
   * Station Chart
