@@ -1,4 +1,4 @@
-* Home
+* 
 * Form
 * Map
   * Sidebar Controls
