@@ -23,4 +23,5 @@ The coloring of icons is determined by sorting all of the displayed values into 
 
 ### Map Coloring
 
+### Download, Share, and Help
 
