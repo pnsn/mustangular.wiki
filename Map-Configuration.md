@@ -1,9 +1,10 @@
-_Important note: for any changes to go into effect, you must press UPDATE_
 ## Available Metrics
+All the metrics that were selected in the form appear in this section. Metrics with no data will appear grey and will not be selectable. Each metric shows the number of stations with data for that metric. 
+There are different display options for each metric and toggling between metrics will change the view. 
 
 ## Options for Selected Metric
+_Important note: for any changes to go into effect, you must press UPDATE_
 ### Channel Priority:
-
 The display channel is selected based on the user's prioritization of the channels. MUSTANGular will display data for a station using the first channel, in order of the prioritized list, that has data. 
 
 ### Display Values:
