@@ -2,8 +2,6 @@
 All the metrics that were selected in the form appear in this section. Metrics with no data will appear grey and will not be selectable. Each metric shows the number of stations with data for that metric. 
 There are different display options for each metric and toggling between metrics will change the view. 
 
-***
-
 ## Options for Selected Metric
 _Important note: for any changes to go into effect, you must press UPDATE_
 ### Channel Priority:
@@ -40,4 +38,6 @@ For example (number of bins = 2):
 To change the map coloring, select the Map Coloring dropdown. There are 10 available gradients to color the map markers with. Each gradient can be reversed by selecting "reverse".
 
 ### Download, Share, and Help
-
+Select the download icon to download the data as an xml, csv, text file, or json. 
+Select share to copy the url to your clipboard.
+Select help to view information about how to use MUSTANGular.
