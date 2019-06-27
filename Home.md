@@ -7,13 +7,13 @@ The measurements information is from the [IRIS MUSTANG measurements service](htt
 
 ### Form: [More about form](https://github.com/pnsn/mustangular/wiki/Form)
 
-### Map: [More about map]
+### Map: [More about map](https://github.com/pnsn/mustangular/wiki/Map)
 
-### Parameters:
-The map view can be altered and shared using URL parameters. Accepted URL parameters for changing the map view are:
+### URL Parameters:
+The form and map view can be altered and shared using URL parameters. Accepted URL parameters for changing the views are:
 
     binmax = # (float) : sets maximum binning value, defaults to 95th percentile
     binmin = # (float) : sets minimum binning value, defaults to 5th percentile
     bincount = # (int) : sets number of bins, defaults to 3
-    view = maximum | minimum | average | 5thpercentile | 95thpercentile (string) : sets the display value for the station, defaults to average
+    view = maximum | minimum | average | 5th_percentile | 95th_percentile (string) : sets the display value for the station, defaults to average
     coloring = string : sets the display colors.  
