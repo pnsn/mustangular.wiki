@@ -29,10 +29,10 @@ The coloring of icons is determined by sorting all of the displayed values into 
 The bins are even in width and inclusive at the lower boundary and inclusive at the upper boundary. Any values that are outside of the limits of the bins are categorized as high or low outliers. For most metrics, the default values are 3 bins, min = 5th percentile of values, max = 95th percentile of values. [Click here for more about default behavior.](https://github.com/pnsn/mustangular/wiki/Map) 
 
 For example (number of bins = 2):
-* Low outliers: < min
-* Bin 1: min - < (max-min)/2
-* Bin 2: (max-min)/2 - max
-* High outliers: > max
+    Low outliers: < min
+    Bin 1: min - < (max-min)/2
+    Bin 2: (max-min)/2 - max
+    High outliers: > max
 
 ### Map Coloring
 To change the map coloring, select the Map Coloring dropdown. There are 10 available gradients to color the map markers with. Each gradient can be reversed by selecting "reverse".
