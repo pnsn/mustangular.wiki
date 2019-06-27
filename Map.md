@@ -1,4 +1,4 @@
-## Default View
+## Default Behavior
 The search parameters and currently selected metric are shown on the top of the page. On the right is a button to return the user to the original edit query form. 
 
 [For More about Changing the Display Click Here](https://github.com/pnsn/mustangular/wiki/Map-Configuration)
