@@ -1,10 +1,3 @@
-# Map View
+## What you're seeing
 
-## Url Parameters
-
-
-## Map View Controls
-
-## Map Interactions
-
-See: stations popups
+## defaults (see: controls)
