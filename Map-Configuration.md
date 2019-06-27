@@ -11,7 +11,7 @@ To change the priority, click on the region containing the list of channels unde
 
 ### Display Values:
 
-MUSTANGular displays data for a station using one channel at a time. (See: Channel Priority) The display value indicates what value is shown for the station. The default value is average. 
+MUSTANGular displays data for a station using one channel at a time. (See: Channel Priority) The display value indicates what value is shown for the station. To change the value, select the dropdown under Value. The default value is average. 
 
 Possible values are: 
 
