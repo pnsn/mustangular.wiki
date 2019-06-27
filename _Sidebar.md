@@ -1,4 +1,4 @@
-* 
+* [Home](https://github.com/pnsn/mustangular/wiki)
 * Form
 * Map
   * Sidebar Controls
