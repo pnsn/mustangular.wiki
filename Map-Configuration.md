@@ -1,3 +1,7 @@
+_Important note: for any changes to go into effect, you must press UPDATE_
+## Available Metrics
+
+## Options for Selected Metric
 ### Channel Priority:
 
 The display channel is selected based on the user's prioritization of the channels. MUSTANGular will display data for a station using the first channel, in order of the prioritized list, that has data. 
@@ -16,3 +20,7 @@ MUSTANGular displays data for a station using one channel at a time. (See: Chann
 ### Binning:
 
 The coloring of icons is determined by sorting all of the displayed values into bins. The upper and lower limits of binned values and the number of bins are selected by the user. The bins are even in width and inclusive at the lower boundary and exclusive at the upper boundary. Any values that are outside of the limits of the bins are categorized as high or low outliers.
+
+### Map Coloring
+
+
