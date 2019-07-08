@@ -6,7 +6,7 @@
 The search parameters and currently selected metric are shown on the top of the page. On the right is a button to return the user to the original edit query form. 
 
 ### Displayed Values
-The map displays each station with a single value. The value is calculated for a single channel for the selected metric over the time range. The selected metric and the display value can be changed on the right. If there is no data for the metric, it will not be selectable. MUSTANGular will choose the first channel that has data, in order of the channel prioritization list. The priority can be configured by selecting channel priority and rearranging the channels. {MORE HERE ABOUT CHANNEL SELECTION}
+The map displays each station with a single value. The value is calculated for a single channel for the selected metric over the time range. The selected metric and the display value can be changed on the right. If there is no data for the metric, it will not be selectable. MUSTANGular will choose the first channel that has data, in order of the channel prioritization list. The priority can be configured by selecting channel priority and rearranging the channels. [More about channel selection.](https://github.com/pnsn/mustangular/wiki/Map-Configuration)
 
 ### Map Colors
 In order to color the stations, all of the values are separated into bins. By default, the value is the average of the data for a station over time. The default binning varies by data type. 
