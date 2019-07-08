@@ -5,9 +5,9 @@ The metric information is from the [IRIS MUSTANG metric service](https://service
 The station data is from the [IRIS FDNSWS service](https://service.iris.edu/fdsnws/station/1/).  
 The measurements information is from the [IRIS MUSTANG measurements service](https://service.iris.edu/mustang/measurements/1).  
 
-### Form: [More about form](https://github.com/pnsn/mustangular/wiki/Form)
+### Form: [Using the form](https://github.com/pnsn/mustangular/wiki/Form)
 
-### Map: [More about map](https://github.com/pnsn/mustangular/wiki/Map)
+### Map: [Using the map](https://github.com/pnsn/mustangular/wiki/Map)
 
 ***
 
