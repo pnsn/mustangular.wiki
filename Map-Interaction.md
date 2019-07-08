@@ -1,5 +1,5 @@
 ## Map Interaction
-Each station is represented by a colored dot on the map (see: display).
+Each station is represented by a colored dot on the map ([Map behavior](https://github.com/pnsn/mustangular/wiki/Map)).
 
 Hovering over a station will activate a pop-up that shows the value used to color the station and the channel (in green) that is used.
 
