@@ -4,23 +4,42 @@ There are different display options for each metric and toggling between metrics
 
 ## Options for Selected Metric
 _Important note: for any changes to go into effect, you must press UPDATE_
+
+### Channel Value (across timespan)
+MUSTANGular displays data for a station using one channel at a time. (See:
+see Display Value) The channel value is the aggregate of all of a channel's measurements.
+Possible values are:
+  maximum : highest measurement for the channel
+  minimum : lowest measurement for the channel
+  average : average of the measurements for the channel
+  median : median of the measurements for the channel
+  5th_percentile : 5th percentile of the measurements for the channel
+  95th_percentile : 95th percentile of measurements for the channel
+
+
+
+### Display Value
+MUSTANGular displays data for a station using one channel at a time. (See:
+see Display Value) The channel value is the aggregate of all of a channel's measurements.
+Possible values are:
+
+
+  Channel Priority : shows a single channel, chosen by the user
+  Aggregate Channels : agregates all channel values to a single value
+
+
 ### Channel Priority:
-The display channel is selected based on the user's prioritization of the channels. MUSTANGular will display data for a station using the first channel, in order of the prioritized list, that has data. 
+This display value option shows a single channel. The display channel is selected based on the user's prioritization of the
+channels. MUSTANGular will display data for a station using the first
+channel, in order of the prioritized list, that has data.
 
-To change the priority, click on the region containing the list of channels under Channel priority. This will open a popup that allows the user to drag and drop channels into the preferred order. Select done to save the channels and UPDATE to update the map.
+### Channel Aggregate:
+This display value option combines all of the channel aggregates into a single value. Options are:
 
-### Display Values:
+  maximum : highest measurement for the channel
+  minimum : lowest measurement for the channel
+  most extreme : maximum value of the absolute values
 
-MUSTANGular displays data for a station using one channel at a time. (See: Channel Priority) The display value indicates what value is shown for the station. To change the value, select the dropdown under Value. The default value is average. 
-
-Possible values are: 
-
-    maximum : highest measurement for the channel
-    minimum : lowest measurement for the channel
-    average : average of the measurements for the channel 
-    median : median of the measurements for the channel
-    5th_percentile : 5th percentile of the measurements for the channel
-    95th_percentile : 95th percentile of measurements for the channel
 
 ### Binning:
 
