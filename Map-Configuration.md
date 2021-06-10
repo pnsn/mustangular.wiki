@@ -9,24 +9,19 @@ _Important note: for any changes to go into effect, you must press UPDATE_
 MUSTANGular displays data for a station using one channel at a time. (See:
 see Display Value) The channel value is the aggregate of all of a channel's measurements.
 Possible values are:
-  maximum : highest measurement for the channel
-  minimum : lowest measurement for the channel
-  average : average of the measurements for the channel
-  median : median of the measurements for the channel
-  5th_percentile : 5th percentile of the measurements for the channel
-  95th_percentile : 95th percentile of measurements for the channel
-
-
+* maximum : highest measurement for the channel
+* minimum : lowest measurement for the channel
+* average : average of the measurements for the channel
+* median : median of the measurements for the channel
+* 5th_percentile : 5th percentile of the measurements for the channel
+* 95th_percentile : 95th percentile of measurements for the channel
 
 ### Display Value
 MUSTANGular displays data for a station using one channel at a time. (See:
 see Display Value) The channel value is the aggregate of all of a channel's measurements.
 Possible values are:
-
-
-  Channel Priority : shows a single channel, chosen by the user
-  Aggregate Channels : agregates all channel values to a single value
-
+* Channel Priority : shows a single channel, chosen by the user
+* Aggregate Channels : agregates all channel values to a single value
 
 ### Channel Priority:
 This display value option shows a single channel. The display channel is selected based on the user's prioritization of the
@@ -36,10 +31,9 @@ channel, in order of the prioritized list, that has data.
 ### Channel Aggregate:
 This display value option combines all of the channel aggregates into a single value. Options are:
 
-  maximum : highest measurement for the channel
-  minimum : lowest measurement for the channel
-  most extreme : maximum value of the absolute values
-
+* maximum : highest measurement for the channel
+* minimum : lowest measurement for the channel
+* most extreme : maximum value of the absolute values
 
 ### Binning:
 
