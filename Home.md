@@ -29,6 +29,9 @@ The map view can be altered and shared using URL parameters. Accepted URL parame
     binmax = # (float) : sets maximum binning value, defaults to 95th percentile
     binmin = # (float) : sets minimum binning value, defaults to 5th percentile
     bincount = # (int) : sets number of bins, defaults to 3
-    view = maximum | minimum | average | 5th_percentile | 95th_percentile (string) : sets the display value for the station, defaults to average
-    coloring = string : sets the display colors
-    channels = string : comma separated list of channel priorities
+    displayValue = maximum | minimum | average | 5th_percentile | 95th_percentile (string) : sets the value calculated for each channel across the time span, defaults to average
+    colocatedType = channel | aggregate: determines whether to use the channel priority or aggregate calculation to display a value for the station, defaults to channel
+    aggregateValue = Minimum | Maximum | Most_Extreme: Display value for a station if colocatedType = aggregate, defaults to Minimum
+    coloring = string : sets the display colors, defaults to red_to_green
+invert = boolean : if true, swaps the ends of the color scale, defaults to false
+    channels = string : comma separated list of channel priorities, if colocatedType = channel
