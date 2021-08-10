@@ -33,5 +33,5 @@ The map view can be altered and shared using URL parameters. Accepted URL parame
     colocatedType = channel | aggregate: determines whether to use the channel priority or aggregate calculation to display a value for the station, defaults to channel
     aggregateValue = Minimum | Maximum | Most_Extreme: Display value for a station if colocatedType = aggregate, defaults to Minimum
     coloring = string : sets the display colors, defaults to red_to_green
-invert = boolean : if true, swaps the ends of the color scale, defaults to false
+    invert = boolean : if true, swaps the ends of the color scale, defaults to false
     channels = string : comma separated list of channel priorities, if colocatedType = channel
