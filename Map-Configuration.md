@@ -6,9 +6,7 @@ There are different display options for each metric and toggling between metrics
 _Important note: for any changes to go into effect, you must press UPDATE_
 
 ### Channel Value (across timespan)
-MUSTANGular displays data for a station using one channel at a time. (See:
-see Display Value) The channel value is the aggregate of all of a channel's measurements.
-Possible values are:
+MUSTANGular displays data for a station using one value (See: Display Value). Each single channel value is calculated from all of a channel's measurements over the time range. Options in the dropdown menu are:
 * maximum : highest measurement for the channel
 * minimum : lowest measurement for the channel
 * average : average of the measurements for the channel
@@ -17,19 +15,16 @@ Possible values are:
 * 95th_percentile : 95th percentile of measurements for the channel
 
 ### Display Value
-MUSTANGular displays data for a station using one channel at a time. (See:
-see Display Value) The channel value is the aggregate of all of a channel's measurements.
+MUSTANGular displays data for a station using one value. There are two methods available:
 Possible values are:
-* Channel Priority : shows a single channel, chosen by the user
-* Aggregate Channels : agregates all channel values to a single value
+* Channel Priority : shows a single channel, according to the channel priority set by the user
+* Aggregate Channels : aggregates all channel values to a single value
 
-### Channel Priority:
-This display value option shows a single channel. The display channel is selected based on the user's prioritization of the
-channels. MUSTANGular will display data for a station using the first
-channel, in order of the prioritized list, that has data.
+### Display Single Channel/Channel Display Priority:
+This display value option shows a single channel. MUSTANGular will display data for a station using the first channel that has data, in order of the prioritized list. The channel priority can be changed by clicking the box under 'Display Single Channel'. This brings up a 'Channel Display Priority' selection tool that allows users to re-order the list of channels. 
 
 ### Channel Aggregate:
-This display value option combines all of the channel aggregates into a single value. Options are:
+This display value option combines all of the co-located channel values into a single value. Options in the dropdown menu are:
 
 * maximum : highest measurement for the channel
 * minimum : lowest measurement for the channel
