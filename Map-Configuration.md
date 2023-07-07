@@ -40,7 +40,7 @@ The coloring of icons is determined by sorting all of the displayed values into 
 The bins are even in width and inclusive at the lower boundary and inclusive at the upper boundary. Any values that are outside of the limits of the bins are categorized as high or low outliers. For most metrics, the default values are 3 bins, min = 5th percentile of values, max = 95th percentile of values. [Click here for more about default behavior.](https://github.com/pnsn/mustangular/wiki/Map) 
 
 
-The "reset" button will revert the bin values to the calculated default.
+The "reset" button will revert the bin values to the calculated default for the metric.
 
 For example (number of bins = 2):
 
