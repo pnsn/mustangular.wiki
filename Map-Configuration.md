@@ -14,6 +14,9 @@ MUSTANGular displays data for a station using one value (See: Display Value). Ea
 * 5th_percentile : 5th percentile of the measurements for the channel
 * 95th_percentile : 95th percentile of measurements for the channel
 
+### Absolute Value ###
+If true MUSTANGular will use the absolute value of the measurement data for the channel value calculation.
+
 ### Display Value
 MUSTANGular displays data for a station using one value. There are two methods available:
 Possible values are:
@@ -35,6 +38,9 @@ This display value option combines all of the co-located channel values into a s
 The coloring of icons is determined by sorting all of the displayed values into bins. The upper and lower limits of binned values and the number of bins are selected by the user. To change the bins, select a min, max, and number of bins in the Binning options.
 
 The bins are even in width and inclusive at the lower boundary and inclusive at the upper boundary. Any values that are outside of the limits of the bins are categorized as high or low outliers. For most metrics, the default values are 3 bins, min = 5th percentile of values, max = 95th percentile of values. [Click here for more about default behavior.](https://github.com/pnsn/mustangular/wiki/Map) 
+
+
+The "reset" button will revert the bin values to the calculated default.
 
 For example (number of bins = 2):
 
