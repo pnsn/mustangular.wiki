@@ -11,7 +11,7 @@ The map displays each station with a single value.  A value is calculated for ea
 ### Map Colors
 In order to color the stations, all of the values are separated into bins. By default, the value is the average of the data for a station over time. The default binning varies by data type. 
 
-For most data, MUSTANGular defaults to the 5th percentile for the minimum binning value, the 95th percentile for the maximum, and 3 bins of even width. The binning range is inclusive on the lower end and inclusive on the upper end. Values greater than the max value or less than the min value are considered outliers.  
+For most data, MUSTANGular defaults to the 5th percentile for the minimum binning value, the 95th percentile for the maximum, and 3 bins of even width. The binning range is inclusive on the lower end and inclusive on the upper end. Values greater than the max value or less than the min value are considered outliers. The "Reset" button can be used to return the bin values to the default values for the metric.
 
 For example:
 
