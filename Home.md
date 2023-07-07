@@ -35,3 +35,5 @@ The map view can be altered and shared using URL parameters. Accepted URL parame
     coloring = string : sets the display colors, defaults to red_to_green
     invert = boolean : if true, swaps the ends of the color scale, defaults to false
     channels = string : comma separated list of channel priorities, if colocatedType = channel
+    absValue = boolean : if true, calculations will use the absolute value of measurement value
+
