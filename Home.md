@@ -1,9 +1,9 @@
 ## General Information:
 ### Data Sources:
 
-The metric information is from the [IRIS MUSTANG metric service](https://service.iris.edu/mustang/metrics/1).  
-The station data is from the [IRIS FDNSWS service](https://service.iris.edu/fdsnws/station/1/).  
-The measurements information is from the [IRIS MUSTANG measurements service](https://service.iris.edu/mustang/measurements/1).  
+The metric information is from the [EarthScope MUSTANG metric service](https://service.earthscope.org/mustang/metrics/1).  
+The station data is from the [EarthScope FDNSWS service](https://service.earthscope.org/fdsnws/station/1/).  
+The measurements information is from the [EarthScope MUSTANG measurements service](https://service.earthscope.org/mustang/measurements/1).  
 
 ### Form: [Using the form](https://github.com/pnsn/mustangular/wiki/Form)
 
@@ -15,7 +15,7 @@ The measurements information is from the [IRIS MUSTANG measurements service](htt
 The form and map view data can be altered with the url. Accepted URL parameters for selecting data are:
 Comma separated lists and wild cards (* and ?) are allowed.
 
-[More about accepted parameters](https://service.iris.edu/mustang/measurements/1)
+[More about accepted parameters](https://service.earthscope.org/mustang/measurements/1)
 
     net = networks
     sta = stations
